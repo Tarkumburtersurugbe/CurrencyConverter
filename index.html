@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="converter">
+    <h2>Currency Converter</h2>
+
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <div class="dropdowns">
+      <select id="fromCurrency">
+         <option value="NGN">NGN (Nigerian Naira)</option>
+                <option value="USD">USD (US Dollar)</option>
+                <option value="EUR">EUR (Euro)</option>
+                <option value="GBP">GBP (British Pound)</option>
+                <option value="JPY">JPY (Japanese Yen)</option>
+                <option value="AUD">AUD (Australian Dollar)</option>
+                <option value="CAD">CAD (Canadian Dollar)</option>
+                <option value="CHF">CHF (Swiss Franc)</option>
+                <option value="CNY">CNY (Chinese Yuan)</option>
+                
+      </select>
+      
+     
+      <select id="toCurrency">
+        <option value="USD">USD (US Dollar)</option>
+                <option value="EUR">EUR (Euro)</option>
+                <option value="GBP">GBP (British Pound)</option>
+                <option value="NGN">NGN (Nigerian Naira)</option>
+                <option value="JPY">JPY (Japanese Yen)</option>
+                <option value="AUD">AUD (Australian Dollar)</option>
+                <option value="CAD">CAD (Canadian Dollar)</option>
+                <option value="CHF">CHF (Swiss Franc)</option>
+                <option value="CNY">CNY (Chinese Yuan)</option>
+
+         </select>
+    </div>
+
+    <button onclick="convertCurrency()">Convert</button>
+
+    <h3 id="result"></h3>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
